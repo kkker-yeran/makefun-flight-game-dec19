@@ -1,4 +1,4 @@
-// Sunset Valley — Ring Run & Landing (Node 22, stdlib only): copies game/ + screenshots/ beside this file to /output (MAKEFUN_OUTPUT_DIR overrides it locally) and writes /output/dossier.json via the vendored make.fun library. Local run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Sunset Valley — Ring Run & Landing, a tiny prop-plane game (Node 22, stdlib only): copies game/ + screenshots/ beside this file to /output (MAKEFUN_OUTPUT_DIR overrides it locally) and writes /output/dossier.json via the vendored make.fun library. Local run: mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 import { cpSync, existsSync, mkdirSync, writeFileSync, closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
