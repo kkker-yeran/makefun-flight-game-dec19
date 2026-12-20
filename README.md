@@ -8,5 +8,5 @@ An original, complete little flight game in one self-contained `game/index.html`
 
 ## How to play
 
-← → / A D bank · ↑ ↓ / W S climb/dive · Shift/Ctrl throttle · Mouse steer · C cockpit view (gauges, yoke, canopy) · G gear · M sound (WebAudio hum + chimes) · R/Space restart/take off. HUD: compass, score, rings, timer, gear, throttle, next-ring distance + guide arrow, altitude/airspeed/attitude gauges (RPM in cockpit).
+← → / A D bank · ↑ ↓ / W S climb/dive · Shift/Ctrl throttle · Mouse steer · C cockpit view (gauges, yoke, canopy) · G gear · M sound (WebAudio hum + chimes) · R/Space restart/take off. HUD: compass, score, rings cleared, timer, gear, throttle, next-ring distance + guide arrow, altitude/airspeed/attitude gauges (RPM in cockpit).
 Open `game/index.html` in a desktop browser — that's all. Demo scenes: `#shot1` title, `#shot2` rings, `#shot3` cockpit, `#shot4` landing. `main.ts` (Node 22, stdlib only) copies `game/` + `screenshots/` to `/output` and writes `dossier.json` via the vendored make.fun library.
